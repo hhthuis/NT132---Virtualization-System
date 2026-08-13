@@ -1,3 +1,4 @@
+https://1drv.ms/f/c/077d6898d312daf5/IgB7_6h7E4lHTZSZXzos5br6AYZl09tds9TaCqPCoqDlOoM?e=j5RRQ9
 # Proxmox VE & Ceph Distributed Virtualization Cluster
 
 ## I. Project Background & Technology Orientation
